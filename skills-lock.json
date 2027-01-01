@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "into": {
+      "commit": "de303c8884433968773cad199cbf22ae49cfe522",
+      "computedHash": "6f94ecf761d79cfc7d123d6f41fe6ef67deae4b321b9f80f947932b6044fad97",
+      "skillPath": "into/SKILL.md",
+      "source": "jha0313/svdev-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

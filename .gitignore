@@ -1,0 +1,19 @@
+# Keep the workspace private by default.
+/*
+!/.gitignore
+!/skills-lock.json
+!/.agents/
+/.agents/*
+!/.agents/skills/
+!/THIRD_PARTY_NOTICES.md
+
+# Personal study materials, including Obsidian data.
+/title/
+
+# Never include generated or local files in skills.
+.DS_Store
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.obsidian/
